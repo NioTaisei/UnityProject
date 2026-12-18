@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7186004, z: -0, w: 0.6954233}
   m_LocalPosition: {x: -0.29395533, y: 1.37613, z: -0.072124064}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -125,3 +125,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c81c315886f3f2544a28e3f713e5fe0d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Block
+  explosion: {fileID: 1246975735577084811, guid: bd68785a47e820e4ab693476d5caf9e4, type: 3}
